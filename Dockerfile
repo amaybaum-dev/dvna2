@@ -1,6 +1,6 @@
 # Damn Vulnerable NodeJS Application
 
-FROM node:carbon
+FROM node:lithium
 LABEL MAINTAINER "Subash SN"
 
 WORKDIR /app
